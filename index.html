@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="대한민국 공정거래법 학습을 위한 반응형 퀴즈 웹앱입니다. 카르텔, 시장지배적지위 남용 등 주요 주제를 다룹니다.">
+    <title>공정거래법 마스터 퀴즈</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="container">
+        <header>
+            <h1><span class="gradient-text">공정거래법</span> 마스터 퀴즈</h1>
+            <p class="subtitle">대한민국 공정거래법의 핵심 개념을 10개의 문항으로 학습해보세요.</p>
+        </header>
+
+        <main id="quiz-app">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-header">
+                    <span id="progress-text">문항 1 / 10</span>
+                    <span id="score-text">점수: 0점</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" style="width: 10%;"></div>
+                </div>
+            </div>
+
+            <!-- Quiz Card -->
+            <div class="quiz-card" id="quiz-card">
+                <div class="question-section">
+                    <div class="question-number" id="q-number">Q 01.</div>
+                    <h2 class="question-text" id="q-text">질문이 여기에 표시됩니다.</h2>
+                </div>
+
+                <div class="options-section" id="options-container">
+                    <!-- Options will be generated here -->
+                </div>
+
+                <div class="feedback-section hidden" id="feedback-container">
+                    <div class="feedback-icon" id="feedback-icon"></div>
+                    <div class="feedback-content">
+                        <h3 id="feedback-title">정답입니다!</h3>
+                        <p id="feedback-explanation">해설이 여기에 표시됩니다.</p>
+                    </div>
+                </div>
+
+                <div class="actions-section">
+                    <button id="next-btn" class="btn primary-btn hidden">다음 문항 <i class="icon-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Result Screen (Initially Hidden) -->
+            <div class="result-card hidden" id="result-card">
+                <div class="result-header">
+                    <h2>퀴즈 결과</h2>
+                    <div class="score-display">
+                        <span class="score-number" id="final-score">0</span>
+                        <span class="score-total">/ 10</span>
+                    </div>
+                    <p class="result-message" id="result-message">수고하셨습니다!</p>
+                </div>
+
+                <div class="summary-section">
+                    <h3>틀린 문항 오답 노트</h3>
+                    <div class="wrong-answers-list" id="wrong-answers-container">
+                        <!-- Wrong answers will be listed here -->
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button id="restart-btn" class="btn secondary-btn">다시 풀기</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 공정거래법 마스터. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
